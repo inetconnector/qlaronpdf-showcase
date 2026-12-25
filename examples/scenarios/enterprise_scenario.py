@@ -1,8 +1,8 @@
-"""CleanPDF Enterprise Scenario — Properties, AcroForm Field & Native Cancel/Veto Events."""
+"""VrelonPDF Enterprise Scenario — Properties, AcroForm Field & Native Cancel/Veto Events."""
 import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "python"))
-from cleanpdf import PdfDocumentBuilder
+from vrelonpdf import PdfDocumentBuilder
 
 def main():
     lib_path = sys.argv[1] if len(sys.argv) > 1 else None
@@ -19,7 +19,7 @@ def main():
         doc.add_text_field(p0, "approver", 72, 700, 300, 724, "Approved")
         pdf = doc.build(compressed_xref=True)
         assert pdf.startswith(b"%PDF-") and doc.page_count == 1 and len(events) >= 2
-        print(f"PASS cleanpdf enterprise: pages={doc.page_count}, veto=OK, events={len(events)}, pdf={len(pdf)}B")
+        print(f"PASS vrelonpdf enterprise: pages={doc.page_count}, veto=OK, events={len(events)}, pdf={len(pdf)}B")
 
 if __name__ == "__main__":
     main()

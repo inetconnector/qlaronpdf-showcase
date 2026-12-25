@@ -2,19 +2,19 @@
   <a href="./README.md">🇺🇸 English</a> · <strong>🇩🇪 Deutsch</strong>
 </p>
 
-# CleanPDF (`v1.0.0`) — Offizielles Public Showcase
+# VrelonPDF (`v1.0.0`) — Offizielles Public Showcase
 
 [![RenderLabels Suite](https://img.shields.io/badge/RenderLabels-SDK%20Suite-0f766e)](https://renderlabels.com/products/)
-[![Version](https://img.shields.io/badge/Version-v1.0.0-0f4c81)](https://renderlabels.com/de/cleanpdf/)
-[![Rust](https://img.shields.io/badge/Core-Pure%20Rust-ea580c)](https://renderlabels.com/de/cleanpdf/)
-[![SBOM](https://img.shields.io/badge/BSI%20TR--03183--2-CycloneDX%201.6-047857)](https://renderlabels.com/sbom/cleanpdf-1.0.0.cdx.json)
+[![Version](https://img.shields.io/badge/Version-v1.0.0-0f4c81)](https://renderlabels.com/de/vrelonpdf/)
+[![Rust](https://img.shields.io/badge/Core-Pure%20Rust-ea580c)](https://renderlabels.com/de/vrelonpdf/)
+[![SBOM](https://img.shields.io/badge/BSI%20TR--03183--2-CycloneDX%201.6-047857)](https://renderlabels.com/sbom/vrelonpdf-1.0.0.cdx.json)
 [![License](https://img.shields.io/badge/Demo%20Code-MIT-64748b)](./LICENSE)
 
 > **Zero-Dependency Rust ISO 32000-2 PDF 2.0, veraPDF-geprüftes PDF/A-3b & AES-256 R6 Sicherheits-SDK**
 >
-> 🌐 **Produktseite (DE):** https://renderlabels.com/de/cleanpdf/ · 📖 **Handbuch:** https://renderlabels.com/cleanpdf/manual.html · 🧪 **Live WASM Playground:** https://renderlabels.com/cleanpdf/#playground
+> 🌐 **Produktseite (DE):** https://renderlabels.com/de/vrelonpdf/ · 📖 **Handbuch:** https://renderlabels.com/vrelonpdf/manual.html · 🧪 **Live WASM Playground:** https://renderlabels.com/vrelonpdf/#playground
 
-![CleanPDF Preview](./samples/previews/preview.svg)
+![VrelonPDF Preview](./samples/previews/preview.svg)
 
 ## Überblick & Kernfunktionen
 
@@ -25,7 +25,7 @@
 
 - **Unterstützte Plattformen:** `win-x64, linux-x64, linux-x86, linux-arm64, linux-armhf, wasm32`
 - **Sprach-Bindings:** `C, C++, C#/.NET, Go, Python, Node.js/WASM, PHP, Java, Rust`
-- **Offline-Lizenzierung:** RFC 8032 Ed25519 (`CLEANPDF-1....`) — kein Phone-Home, keine Telemetrie, 100 % Air-Gap-fähig.
+- **Offline-Lizenzierung:** RFC 8032 Ed25519 (`VRELONPDF-1....`) — kein Phone-Home, keine Telemetrie, 100 % Air-Gap-fähig.
 
 ## Branchen- & Einsatzszenarien
 
@@ -40,11 +40,11 @@
 
 ```bash
 # 1. Showcase-Repository klonen
-git clone https://github.com/renderlabels/cleanpdf-showcase.git
-cd cleanpdf-showcase
+git clone https://github.com/renderlabels/vrelonpdf-showcase.git
+cd vrelonpdf-showcase
 
 # 2. Offizielles Multi-Architektur-SDK von renderlabels.com laden
-#    https://renderlabels.com/cleanpdf/cleanpdf-sdk-1.0.0.zip
+#    https://renderlabels.com/vrelonpdf/vrelonpdf-sdk-1.0.0.zip
 
 # 3. Python-Schnellstart ausführen
 python examples/python/quickstart.py
@@ -58,7 +58,7 @@ python examples/scenarios/enterprise_scenario.py
 ```mermaid
 flowchart LR
   In["Synthetischer Input<br/>samples/inputs/archival_dossier.json"] --> App["Host-App<br/>Python / C# / Go / Rust / WASM"]
-  App --> ABI["Stabile C-ABI / WASM-ABI<br/>CleanPDF v1.0.0"]
+  App --> ABI["Stabile C-ABI / WASM-ABI<br/>VrelonPDF v1.0.0"]
   ABI --> Out["Deterministischer Output<br/>SVG / PDF / JSON / Validierung"]
 ```
 
@@ -68,8 +68,8 @@ Siehe [docs/ARCHITECTURE.de.md](./docs/ARCHITECTURE.de.md) für Details.
 
 | Workload | Schnittstelle | p50 | p95 | Durchsatz |
 |---|---|---:|---:|---:|
-| Generate PDF 2.0 A4 (Compressed XRef) | `Python ctypes -> cleanpdf_ffi.dll` | 42.2 µs | 44.2 µs | **23,476.8 ops/s** |
-| Parse + Validate + Extract Text | `Python ctypes -> cleanpdf_ffi.dll` | 114.2 µs | 117.9 µs | **8,734.6 ops/s** |
+| Generate PDF 2.0 A4 (Compressed XRef) | `Python ctypes -> vrelonpdf_ffi.dll` | 42.2 µs | 44.2 µs | **23,476.8 ops/s** |
+| Parse + Validate + Extract Text | `Python ctypes -> vrelonpdf_ffi.dll` | 114.2 µs | 117.9 µs | **8,734.6 ops/s** |
 
 ## Standards, Konformität & Transparente Grenzen
 
@@ -87,5 +87,5 @@ Siehe [docs/ARCHITECTURE.de.md](./docs/ARCHITECTURE.de.md) für Details.
 
 - **Showcase-Code in diesem Repo:** MIT-Lizenz ([LICENSE](./LICENSE))
 - **Kommerzielle SDK-Binärdateien & 14-Tage-Testkey:** https://renderlabels.com/pricing.html
-- **CycloneDX 1.6 SBOM:** https://renderlabels.com/sbom/cleanpdf-1.0.0.cdx.json
+- **CycloneDX 1.6 SBOM:** https://renderlabels.com/sbom/vrelonpdf-1.0.0.cdx.json
 - **Umbrella Suite Hub (alle 12 SDKs):** https://github.com/renderlabels/renderlabels-suite-showcase

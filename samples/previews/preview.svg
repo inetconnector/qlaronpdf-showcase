@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340" role="img" aria-label="CleanPDF 1.0 Verified Throughput Benchmarks">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340" role="img" aria-label="VrelonPDF 1.0 Verified Throughput Benchmarks">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#ffffff"/>
@@ -14,7 +14,7 @@
     </linearGradient>
   </defs>
   <rect width="920" height="340" rx="12" fill="url(#bg)" stroke="#d4d4d0"/>
-  <text x="28" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#161b22">CleanPDF 1.0 — Verified Single-Thread Throughput (Native C-ABI via Python ctypes)</text>
+  <text x="28" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#161b22">VrelonPDF 1.0 — Verified Single-Thread Throughput (Native C-ABI via Python ctypes)</text>
   <text x="28" y="57" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#5c6675">Measured end-to-end including FFI marshaling, FlateDecode compression, AcroForm /AP synthesis, Arlington validation &amp; zero-leak GC</text>
 
   <!-- Row 1 -->

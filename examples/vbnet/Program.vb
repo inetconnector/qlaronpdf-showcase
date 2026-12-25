@@ -1,13 +1,13 @@
 Imports System
-Imports CleanPdf
+Imports VrelonPdf
 
 Module Program
     Function Main() As Integer
-        Dim ver As String = CleanPdfDocumentBuilder.EngineVersion
+        Dim ver As String = VrelonPdfDocumentBuilder.EngineVersion
         If ver <> "1.0.0" Then Return 1
 
         Dim eventCount As Integer = 0
-        Using b As New CleanPdfDocumentBuilder()
+        Using b As New VrelonPdfDocumentBuilder()
             AddHandler b.PageAdding, Sub(s, e)
                                          eventCount += 1
                                          If e.WidthPt > 2000 Then e.Cancel = True
@@ -18,12 +18,12 @@ Module Program
             b.Title = "VB.NET PDF 2.0 Bericht"
             b.Author = "RenderLabels"
             Dim p0 = b.AddPage()
-            b.DrawText(p0, "Helvetica-Bold", 16, 50, 780, 0.1, 0.2, 0.5, "Hallo aus VB.NET + CleanPDF!")
+            b.DrawText(p0, "Helvetica-Bold", 16, 50, 780, 0.1, 0.2, 0.5, "Hallo aus VB.NET + VrelonPDF!")
             If b.AddPage(5000, 5000) >= 0 Then Return 2
 
             Dim pdf = b.Build()
             If pdf.Length < 400 Then Return 3
-            Console.WriteLine($"VB.NET CleanPDF OO SDK PASS (version={ver}, pages={b.PageCount}, events={eventCount}, pdf={pdf.Length}B)")
+            Console.WriteLine($"VB.NET VrelonPDF OO SDK PASS (version={ver}, pages={b.PageCount}, events={eventCount}, pdf={pdf.Length}B)")
         End Using
         Return 0
     End Function

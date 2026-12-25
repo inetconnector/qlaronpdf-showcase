@@ -1,5 +1,5 @@
-/** CleanPDF TypeScript / WASM API Definitions */
-export type CleanPdfEventName =
+/** VrelonPDF TypeScript / WASM API Definitions */
+export type VrelonPdfEventName =
   | "page_adding"
   | "page_added"
   | "property_changed"
@@ -8,11 +8,11 @@ export type CleanPdfEventName =
   | "before_build"
   | "after_build";
 
-export interface CleanPdfEventPayload {
+export interface VrelonPdfEventPayload {
   [key: string]: unknown;
 }
 
-export type CleanPdfEventHandler = (payload: CleanPdfEventPayload) => boolean | void;
+export type VrelonPdfEventHandler = (payload: VrelonPdfEventPayload) => boolean | void;
 
 export interface PdfDocumentBuilder {
   readonly version: string;
@@ -20,7 +20,7 @@ export interface PdfDocumentBuilder {
   author: string;
   subject: string;
   readonly pageCount: number;
-  on(event: CleanPdfEventName, handler: CleanPdfEventHandler): void;
+  on(event: VrelonPdfEventName, handler: VrelonPdfEventHandler): void;
   addPage(widthPt?: number, heightPt?: number): number;
   fillRect(page: number, x: number, y: number, w: number, h: number, r: number, g: number, b: number): void;
   drawText(page: number, text: string, x: number, y: number, font?: string, size?: number): void;

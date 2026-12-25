@@ -26,14 +26,14 @@ func readCstr(p uintptr) string {
 func main() {
 	dllPath := os.Args[1]
 	dll := syscall.NewLazyDLL(dllPath)
-	verPtr, _, _ := dll.NewProc("cleanpdf_version").Call()
-	h, _, _ := dll.NewProc("cleanpdf_builder_new").Call()
+	verPtr, _, _ := dll.NewProc("vrelonpdf_version").Call()
+	h, _, _ := dll.NewProc("vrelonpdf_builder_new").Call()
 	events := 0
 	cb := syscall.NewCallback(func(ev, payload, ud uintptr) uintptr { events++; return 0 })
-	dll.NewProc("cleanpdf_builder_set_event_callback").Call(h, cb, 0)
-	dll.NewProc("cleanpdf_builder_set_property").Call(h, cstr("title"), cstr("CleanPDF OO Demo"))
-	dll.NewProc("cleanpdf_builder_add_page").Call(h, 0, 0)
-	dll.NewProc("cleanpdf_builder_free").Call(h)
+	dll.NewProc("vrelonpdf_builder_set_event_callback").Call(h, cb, 0)
+	dll.NewProc("vrelonpdf_builder_set_property").Call(h, cstr("title"), cstr("VrelonPDF OO Demo"))
+	dll.NewProc("vrelonpdf_builder_add_page").Call(h, 0, 0)
+	dll.NewProc("vrelonpdf_builder_free").Call(h)
 	if events < 1 { panic("expected >= 1 native event") }
-	fmt.Printf("CleanPdf Go OO FFI PASS (version=%s, events=%d)\n", readCstr(verPtr), events)
+	fmt.Printf("VrelonPdf Go OO FFI PASS (version=%s, events=%d)\n", readCstr(verPtr), events)
 }

@@ -1,3 +1,3 @@
-module renderlabels/cleanpdf_oo
+module renderlabels/vrelonpdf_oo
 
 go 1.21
